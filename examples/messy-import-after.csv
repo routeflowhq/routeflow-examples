@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,priority,delivery_window_start,delivery_window_end,notes
+Cleaned Stop 01,Synthetic Delivery Address 21,Rockhampton,QLD,4700,Example Contact 31,0400 500 031,DEMO-MESSY-001,high,09:00,12:00,Call before lunch
+Cleaned Stop 02,Synthetic Delivery Address 22,North Rockhampton,QLD,4701,Example Contact 32,0400 500 032,DEMO-MESSY-002,normal,,,Leave near roller door
+Cleaned Stop 03,Synthetic Delivery Address 23,Gracemere,QLD,4702,Example Contact 33,0400 500 033,DEMO-MESSY-003,normal,13:00,17:00,Fragile parcel

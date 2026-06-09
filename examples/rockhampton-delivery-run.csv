@@ -1,0 +1,6 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,delivery_window_start,delivery_window_end,notes
+Depot,Demo Depot Address,Rockhampton,QLD,4700,Dispatch,0400 300 000,DEMO-DEPOT,08:00,08:15,Start location
+Morning Drop 01,Synthetic Delivery Address 11,Allenstown,QLD,4700,Example Contact 11,0400 300 011,DEMO-RKY-011,08:30,10:00,Light parcel
+Morning Drop 02,Synthetic Delivery Address 12,Wandal,QLD,4700,Example Contact 12,0400 300 012,DEMO-RKY-012,09:00,11:30,Signature preferred
+Midday Drop 01,Synthetic Delivery Address 13,Park Avenue,QLD,4701,Example Contact 13,0400 300 013,DEMO-RKY-013,11:00,13:00,Call on arrival
+Afternoon Drop 01,Synthetic Delivery Address 14,Gracemere,QLD,4702,Example Contact 14,0400 300 014,DEMO-RKY-014,13:30,15:30,Leave at reception

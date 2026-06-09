@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,pickup_type,service_minutes,notes
+Demo Waste Pickup 01,Synthetic Pickup Address 31,Rockhampton,QLD,4700,Example Contact 61,0400 800 061,DEMO-WASTE-001,cardboard,10,Access via rear lane
+Demo Waste Pickup 02,Synthetic Pickup Address 32,The Range,QLD,4700,Example Contact 62,0400 800 062,DEMO-WASTE-002,general,15,Gate code supplied by site contact
+Demo Waste Pickup 03,Synthetic Pickup Address 33,Frenchville,QLD,4701,Example Contact 63,0400 800 063,DEMO-WASTE-003,green,10,Bins beside loading dock

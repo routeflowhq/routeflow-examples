@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_type,job_reference,priority,service_minutes,notes
+Demo Pickup 01,Synthetic Pickup Address 1,Rockhampton,QLD,4700,Example Contact 01,0400 100 001,pickup,DEMO-PU-001,normal,10,Collect two cartons
+Demo Service 01,Synthetic Service Address 1,Allenstown,QLD,4700,Example Contact 02,0400 100 002,service,DEMO-SVC-001,high,25,Access via side entry
+Demo Pickup 02,Synthetic Pickup Address 2,Kawana,QLD,4701,Example Contact 03,0400 100 003,pickup,DEMO-PU-002,normal,10,Confirm paperwork

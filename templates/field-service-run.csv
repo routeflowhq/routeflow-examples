@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,skill_required,service_minutes,appointment_window_start,appointment_window_end,notes
+Demo Service Stop 01,Synthetic Service Address 1,Brisbane,QLD,4000,Example Contact 01,0400 200 001,DEMO-FS-001,general,30,08:30,10:30,Standard inspection
+Demo Service Stop 02,Synthetic Service Address 2,Fortitude Valley,QLD,4006,Example Contact 02,0400 200 002,DEMO-FS-002,electrical,45,11:00,13:00,Bring access kit
+Demo Service Stop 03,Synthetic Service Address 3,South Brisbane,QLD,4101,Example Contact 03,0400 200 003,DEMO-FS-003,general,20,14:00,16:00,Customer prefers SMS

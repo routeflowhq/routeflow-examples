@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,delivery_window_start,delivery_window_end,vehicle_note,notes
+Demo Parts Stop 01,Synthetic Workshop Address 1,Rockhampton,QLD,4700,Example Contact 51,0400 700 051,DEMO-PARTS-001,08:30,10:30,ute,Two small cartons
+Demo Parts Stop 02,Synthetic Workshop Address 2,Kawana,QLD,4701,Example Contact 52,0400 700 052,DEMO-PARTS-002,10:00,12:00,ute,Collect exchange part
+Demo Parts Stop 03,Synthetic Workshop Address 3,Park Avenue,QLD,4701,Example Contact 53,0400 700 053,DEMO-PARTS-003,13:00,15:00,van,One bulky item

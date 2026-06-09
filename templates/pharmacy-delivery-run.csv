@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,delivery_window_start,delivery_window_end,priority,notes
+Demo Pharmacy Stop 01,Synthetic Pharmacy Address 1,Rockhampton,QLD,4700,Example Contact 41,0400 600 041,DEMO-PHARM-001,09:00,11:00,high,Small parcel - hand to recipient
+Demo Pharmacy Stop 02,Synthetic Pharmacy Address 2,Allenstown,QLD,4700,Example Contact 42,0400 600 042,DEMO-PHARM-002,10:00,13:00,normal,Call on arrival
+Demo Pharmacy Stop 03,Synthetic Pharmacy Address 3,Gracemere,QLD,4702,Example Contact 43,0400 600 043,DEMO-PHARM-003,13:00,16:00,normal,Leave with reception only

@@ -1,0 +1,4 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,delivery_window_start,delivery_window_end,notes
+Demo Stop 01,Synthetic Address 1,Rockhampton,QLD,4700,Example Contact 01,0400 000 001,DEMO-DEL-001,09:00,11:00,Leave at front counter
+Demo Stop 02,Synthetic Address 2,North Rockhampton,QLD,4701,Example Contact 02,0400 000 002,DEMO-DEL-002,10:00,12:00,Call on arrival
+Demo Stop 03,Synthetic Address 3,Gracemere,QLD,4702,Example Contact 03,0400 000 003,DEMO-DEL-003,13:00,15:00,Fragile parcel

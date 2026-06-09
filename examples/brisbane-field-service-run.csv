@@ -1,0 +1,6 @@
+stop_name,address,suburb,state,postcode,contact_name,phone,job_reference,skill_required,service_minutes,appointment_window_start,appointment_window_end,notes
+Depot,Demo Service Depot,Brisbane,QLD,4000,Dispatch,0400 400 000,DEMO-BNE-DEPOT,general,0,08:00,08:15,Start location
+Inspection 01,Synthetic Inspection Address 1,Spring Hill,QLD,4000,Example Contact 21,0400 400 021,DEMO-BNE-021,general,25,08:30,10:30,Standard inspection
+Inspection 02,Synthetic Inspection Address 2,Fortitude Valley,QLD,4006,Example Contact 22,0400 400 022,DEMO-BNE-022,electrical,45,10:30,12:30,Requires access code
+Inspection 03,Synthetic Inspection Address 3,West End,QLD,4101,Example Contact 23,0400 400 023,DEMO-BNE-023,general,30,13:00,15:00,Bring spare labels
+Inspection 04,Synthetic Inspection Address 4,Woolloongabba,QLD,4102,Example Contact 24,0400 400 024,DEMO-BNE-024,general,20,15:00,17:00,Customer prefers SMS
